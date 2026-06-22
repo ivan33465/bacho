@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contra el Clasismo | Discriminación por Clase Social - Información y Ayuda</title>
+    <!-- Imágenes reales desde Unsplash y otras fuentes libres -->
+    <style>
+        :root {
+            --deep-green: #1a3c34;
+            --olive: #5c8a60;
+            --gold: #d4a853;
+            --terracotta: #c17a53;
+            --cream: #faf3e8;
+            --sand: #f0e4d4;
+            --charcoal: #2d2d2d;
+            --white: #ffffff;
+            --soft-gray: #f5f5f5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: var(--cream);
+            font-size: 1.05rem;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        /* Banner superior */
+        .top-banner {
+            background-color: var(--terracotta);
+            color: white;
+            text-align: center;
+            padding: 12px 20px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            letter-spacing: 0.5px;
+        }
+        .top-banner a {
+            color: white;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        /* Header Hero con imagen de fondo */
+        .hero-section {
+            background: linear-gradient(150deg, rgba(26,60,52,0.85) 0%, rgba(45,90,75,0.8) 30%, rgba(61,122,92,0.7) 70%, rgba(74,140,106,0.65) 100%), url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color: white;
+            padding: 80px 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -100px;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            background: rgba(212, 168, 83, 0.15);
+            pointer-events: none;
+        }
+        .hero-section::after {
+            content: '';
+            position: absolute;
+            bottom: -60px;
+            left: -80px;
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: rgba(193, 122, 83, 0.2);
+            pointer-events: none;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .hero-content .icon-main {
+            font-size: 4.5rem;
+            display: block;
+            margin-bottom: 15px;
+            text-shadow: 0 2px 12px rgba(0,0,0,0.3);
+        }
+        .hero-content h1 {
+            font-size: 3.2rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+            line-height: 1.2;
+            text-shadow: 0 2px 15px rgba(0,0,0,0.4);
+        }
+        .hero-content h1 span {
+            color: var(--gold);
+            font-style: italic;
+            display: block;
+        }
+        .hero-content p {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            margin-bottom: 35px;
+            max-width: 650px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+        .btn-group {
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            display: inline-block;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+        .btn-gold {
+            background-color: var(--gold);
+            color: #1a3c34;
+            border-color: var(--gold);
+        }
+        .btn-gold:hover {
+            background-color: transparent;
+            color: var(--gold);
+            border-color: var(--gold);
+        }
+        .btn-outline {
+            background-color: transparent;
+            color: white;
+            border-color: white;
+        }
+        .btn-outline:hover {
+            background-color: white;
+            color: #1a3c34;
+        }
+        .btn-terracotta {
+            background-color: var(--terracotta);
+            color: white;
+            border-color: var(--terracotta);
+        }
+        .btn-terracotta:hover {
+            background-color: transparent;
+            color: var(--terracotta);
+            border-color: var(--terracotta);
+        }
+
+        /* Navegación */
+        nav {
+            background-color: var(--white);
+            box-shadow: 0 3px 18px rgba(0,0,0,0.07);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 14px 20px;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--charcoal);
+            font-weight: 600;
+            padding: 9px 22px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            background-color: var(--soft-gray);
+        }
+        nav a:hover {
+            background-color: var(--deep-green);
+            color: white;
+        }
+
+        /* Secciones */
+        section {
+            padding: 65px 0;
+        }
+        .section-light {
+            background-color: var(--white);
+        }
+        h2 {
+            font-size: 2.3rem;
+            text-align: center;
+            margin-bottom: 18px;
+            color: var(--deep-green);
+            font-weight: 700;
+        }
+        .subtitle {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 45px;
+            color: #666;
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        /* Grid de tarjetas */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            border: 1px solid #e8e0d5;
+            transition: all 0.35s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-color: var(--gold);
+        }
+        .card .card-icon {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            background-size: cover;
+            background-position: center;
+            color: white;
+            font-weight: bold;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        .card .card-icon.img-icon {
+            background-size: cover;
+            background-position: center;
+        }
+        .card h3 {
+            color: var(--deep-green);
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+        .card p {
+            color: #555;
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        /* Lista de manifestaciones con imagenes de fondo sutiles */
+        .manifest-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .manifest-item {
+            background: white;
+            padding: 22px 25px;
+            border-radius: 14px;
+            border-left: 6px solid var(--terracotta);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            position: relative;
+            overflow: hidden;
+        }
+        .manifest-item h4 {
+            color: var(--deep-green);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        /* Estadísticas */
+        .stats-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+        .stat-box {
+            background: var(--sand);
+            padding: 28px 22px;
+            border-radius: 18px;
+            text-align: center;
+            min-width: 170px;
+            flex: 1 1 160px;
+            max-width: 220px;
+            background-size: cover;
+            background-position: center;
+            color: #1a3c34;
+            position: relative;
+        }
+        .stat-box .number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--deep-green);
+            display: block;
+            line-height: 1;
+        }
+        .stat-box .label {
+            font-size: 0.9rem;
+            color: #555;
+            margin-top: 8px;
+        }
+
+        /* Cita */
+        .quote-block {
+            background: linear-gradient(135deg, #2d5a4b, #1a3c34), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            background-blend-mode: overlay;
+            color: white;
+            padding: 45px 35px;
+            border-radius: 25px;
+            text-align: center;
+            margin: 35px 0;
+            font-size: 1.3rem;
+            font-style: italic;
+            position: relative;
+        }
+        .quote-block::before {
+            content: '"';
+            font-size: 7rem;
+            color: var(--gold);
+            position: absolute;
+            left: 25px;
+            top: -15px;
+            opacity: 0.7;
+            font-family: Georgia, serif;
+        }
+
+        /* Recursos */
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+            margin-top: 25px;
+        }
+        .resource-card {
+            background: white;
+            border-radius: 16px;
+            padding: 25px 20px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--olive);
+            transition: 0.3s;
+        }
+        .resource-card:hover {
+            border-top-color: var(--gold);
+            transform: scale(1.02);
+        }
+        .resource-card .res-icon {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+        }
+        .resource-card h4 {
+            color: var(--deep-green);
+            margin-bottom: 8px;
+        }
+        .resource-card .link {
+            color: var(--terracotta);
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+        .resource-card .link:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background-color: #1a3c34;
+            color: #ddd;
+            text-align: center;
+            padding: 40px 25px;
+        }
+        footer a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2.2rem;
+            }
+            nav .container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Banner superior -->
+    <div class="top-banner">
+        🤝 ¿Sufres discriminación por tu origen social o situación económica? No estás solo/a. <a href="#recursos">Ver recursos de ayuda</a>
+    </div>
+
+    <!-- Hero con imagen real -->
+    <header class="hero-section">
+        <div class="hero-content">
+            <span class="icon-main">⚖️</span>
+            <h1>Clasismo <span>La Discriminación Invisible</span></h1>
+            <p>El clasismo es la discriminación basada en la clase social, origen socioeconómico o nivel de ingresos. Una barrera silenciosa que divide sociedades y limita oportunidades.</p>
+            <div class="btn-group">
+                <a href="#que-es" class="btn btn-gold">¿Qué es el Clasismo?</a>
+                <a href="#recursos" class="btn btn-outline">Centros de Ayuda</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav>
+        <div class="container">
+            <a href="#que-es">Definición</a>
+            <a href="#manifestaciones">Manifestaciones</a>
+            <a href="#datos">Datos</a>
+            <a href="#educacion">Educación</a>
+            <a href="#recursos">Ayuda</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- ¿Qué es el clasismo? con imágenes reales en íconos -->
+        <section id="que-es">
+            <div class="container">
+                <h2>¿Qué es el Clasismo?</h2>
+                <p class="subtitle">Un sistema de creencias y actitudes que valora a las personas según su posición económica, perpetuando desigualdades estructurales.</p>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon img-icon" style="background-image: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                        <h3>Clasismo Estructural</h3>
+                        <p>Incrustado en leyes, sistemas educativos y económicos que favorecen a las clases altas y dificultan la movilidad social. Se refleja en el acceso desigual a salud, educación y justicia.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon img-icon" style="background-image: url('https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                        <h3>Clasismo Cotidiano</h3>
+                        <p>Comentarios despectivos sobre trabajos "inferiores", burlas por la forma de hablar o vestir, tratar con desdén a personas en situación de pobreza. Microagresiones normalizadas.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon img-icon" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                        <h3>Clasismo Internalizado</h3>
+                        <p>Cuando personas de clases desfavorecidas interiorizan mensajes de inferioridad, limitando sus aspiraciones o sintiendo vergüenza de sus orígenes. Un daño psicológico profundo.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Manifestaciones del clasismo -->
+        <section id="manifestaciones" class="section-light">
+            <div class="container">
+                <h2>¿Cómo se Manifiesta el Clasismo?</h2>
+                <p class="subtitle">Formas cotidianas y estructurales en que la discriminación por clase social se hace presente.</p>
+                <div class="manifest-list">
+                    <div class="manifest-item">
+                        <h4>🏠 Acceso a la Vivienda</h4>
+                        <p>Segregación residencial, negación de alquileres por "falta de referencias", gentrificación que desplaza a comunidades.</p>
+                    </div>
+                    <div class="manifest-item">
+                        <h4>🎓 Educación</h4>
+                        <p>Escuelas con recursos desiguales según el barrio, sesgo docente hacia estudiantes de menor nivel socioeconómico, acceso limitado a universidades.</p>
+                    </div>
+                    <div class="manifest-item">
+                        <h4>💼 Ámbito Laboral</h4>
+                        <p>Salarios más bajos por el mismo trabajo, desprecio a oficios manuales, exigencia de títulos universitarios para tareas que no los requieren, discriminación por vestimenta o acento.</p>
+                    </div>
+                    <div class="manifest-item">
+                        <h4>⚕️ Salud</h4>
+                        <p>Atención médica de menor calidad, menor tiempo de consulta, prejuicios sobre "pacientes de escasos recursos", barreras económicas para tratamientos.</p>
+                    </div>
+                    <div class="manifest-item">
+                        <h4>⚖️ Sistema Judicial</h4>
+                        <p>Trato diferenciado según apariencia socioeconómica, dificultad para acceder a defensa legal de calidad, criminalización de la pobreza.</p>
+                    </div>
+                    <div class="manifest-item">
+                        <h4>📱 Medios y Cultura</h4>
+                        <p>Estereotipos de "pobreza = delincuencia", ridiculización de barrios populares, representación sesgada en series y noticias.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Datos y estadísticas con imagen de fondo en cada stat -->
+        <section id="datos">
+            <div class="container">
+                <h2>El Clasismo en Cifras</h2>
+                <p class="subtitle">Datos que evidencian la magnitud de la desigualdad estructural por clase social en el mundo.</p>
+                <div class="stats-row">
+                    <div class="stat-box" style="background-image: linear-gradient(rgba(240,228,212,0.85), rgba(240,228,212,0.85)), url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80'); background-size: cover; background-position: center;">
+                        <span class="number">10%</span>
+                        <span class="label">de la población mundial posee el 76% de la riqueza global</span>
+                    </div>
+                    <div class="stat-box" style="background-image: linear-gradient(rgba(240,228,212,0.85), rgba(240,228,212,0.85)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80'); background-size: cover; background-position: center;">
+                        <span class="number">6x</span>
+                        <span class="label">más probabilidades de ir a prisión siendo de clase baja por el mismo delito</span>
+                    </div>
+                    <div class="stat-box" style="background-image: linear-gradient(rgba(240,228,212,0.85), rgba(240,228,212,0.85)), url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80'); background-size: cover; background-position: center;">
+                        <span class="number">40%</span>
+                        <span class="label">de personas en pobreza reportan discriminación en servicios de salud</span>
+                    </div>
+                    <div class="stat-box" style="background-image: linear-gradient(rgba(240,228,212,0.85), rgba(240,228,212,0.85)), url('https://images.unsplash.com/photo-1523050854058-8df90110c7f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80'); background-size: cover; background-position: center;">
+                        <span class="number">3x</span>
+                        <span class="label">más difícil acceder a educación superior para el quintil más pobre</span>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 25px; font-size: 0.9rem; color: #777;">Fuentes: Oxfam, ONU, CEPAL, Banco Mundial.</p>
+            </div>
+        </section>
+
+        <!-- Educación y acción con imágenes en cards -->
+        <section id="educacion" class="section-light">
+            <div class="container">
+                <h2>Educación para Combatir el Clasismo</h2>
+                <p class="subtitle">Reconocer nuestros privilegios y prejuicios es el primer paso para construir una sociedad más justa.</p>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon img-icon" style="background-image: url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                        <h3>Lecturas Recomendadas</h3>
+                        <p>"Los ricos y los pobres" (Oxfam), "El origen de la desigualdad" (Rousseau), "Pobreza y prejuicio" (William Ryan), "Capital e ideología" (Thomas Piketty).</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon img-icon" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                        <h3>Películas y Documentales</h3>
+                        <p>"Parásitos" (Bong Joon-ho), "Yo, Daniel Blake" (Ken Loach), "El hoyo" (Galder Gaztelu-Urrutia), "Desigualdad: ¿Para qué sirve?" (Netflix).</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon img-icon" style="background-image: url('https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80');"></div>
+                        <h3>Acciones Cotidianas</h3>
+                        <p>Cuestiona estereotipos sobre la pobreza, valora todos los trabajos, no juzgues por apariencia, apoya políticas de igualdad de oportunidades.</p>
+                    </div>
+                </div>
+                <div class="quote-block">
+                    "La pobreza no es una falla de carácter. Es una falla del sistema. El clasismo es el prejuicio que culpa a la víctima de su propia situación."
+                </div>
+            </div>
+        </section>
+
+        <!-- Recursos de ayuda con imágenes -->
+        <section id="recursos">
+            <div class="container">
+                <h2>Organizaciones y Recursos de Apoyo</h2>
+                <p class="subtitle">Si has sido víctima de clasismo o discriminación por tu condición socioeconómica, estas instituciones pueden ayudarte.</p>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <div class="res-icon">🌐</div>
+                        <h4>ONU Desarrollo Social</h4>
+                        <p>Programas contra la desigualdad y la pobreza. Informes y recursos globales.</p>
+                        <a href="https://www.un.org/development/desa/dspd/" target="_blank" rel="noopener" class="link">Visitar →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">🏛️</div>
+                        <h4>CONAPRED (México)</h4>
+                        <p>Denuncias por discriminación por condición social o económica. Tel: 800 543 0033.</p>
+                        <a href="https://www.conapred.org.mx/" target="_blank" rel="noopener" class="link">Denunciar →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">🤲</div>
+                        <h4>Oxfam Internacional</h4>
+                        <p>Lucha contra la desigualdad extrema. Campañas, investigaciones y voluntariado.</p>
+                        <a href="https://www.oxfam.org/es" target="_blank" rel="noopener" class="link">Participar →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">⚖️</div>
+                        <h4>Defensorías del Pueblo</h4>
+                        <p>Organismos locales que reciben quejas por discriminación y vulneración de derechos.</p>
+                        <a href="https://www.ohchr.org/es/national-human-rights-institutions" target="_blank" rel="noopener" class="link">Buscar en mi país →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">🏠</div>
+                        <h4>Hábitat para la Humanidad</h4>
+                        <p>Organización que lucha por vivienda digna sin discriminación por ingresos.</p>
+                        <a href="https://www.habitat.org/es" target="_blank" rel="noopener" class="link">Conocer más →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">🧠</div>
+                        <h4>Apoyo Psicológico</h4>
+                        <p>Recursos de salud mental para personas afectadas por estrés financiero y discriminación.</p>
+                        <a href="https://www.psychologytoday.com/us/therapists" target="_blank" rel="noopener" class="link">Buscar terapeuta →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">📚</div>
+                        <h4>UNESCO Educación Inclusiva</h4>
+                        <p>Programas para garantizar educación de calidad sin importar el origen socioeconómico.</p>
+                        <a href="https://www.unesco.org/es/education/inclusion" target="_blank" rel="noopener" class="link">Información →</a>
+                    </div>
+                    <div class="resource-card">
+                        <div class="res-icon">📢</div>
+                        <h4>Línea de Emergencia Social</h4>
+                        <p>Asistencia inmediata para personas en situación de vulnerabilidad económica extrema.</p>
+                        <a href="tel:911" class="link">Llamar al 911 →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p style="font-size: 1.2rem; margin-bottom: 12px;">🤝 La dignidad no depende del ingreso. Combatir el clasismo es construir humanidad.</p>
+            <p style="font-size: 0.9rem; opacity: 0.8;">Página educativa sin fines de lucro. Recopilación de recursos de organizaciones internacionales.</p>
+            <p style="margin-top: 15px; font-size: 0.85rem;">
+                <a href="https://www.un.org/es/">ONU</a> · 
+                <a href="https://www.oxfam.org/es">Oxfam</a> · 
+                <a href="https://www.unesco.org/es">UNESCO</a> · 
+                <a href="https://www.ohchr.org/es">Derechos Humanos</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
